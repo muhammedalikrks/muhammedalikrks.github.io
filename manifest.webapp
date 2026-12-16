@@ -1,0 +1,34 @@
+{
+  "name": "Ezan Vakti Türkiye",
+  "description": "Namaz vakitleri, sonraki vakte geri sayım, kerahat vakitleri ve imsakiye. Türkiye'nin bütün il ve ilçeleri, Diyanet verisi. Her gün bir âyet, bir hadis ve Mahmud Efendi Hazretleri'nden bir söz. Vakitler yılda bir kez indirilir, internetsiz çalışır.",
+  "launch_path": "/index.html",
+  "type": "privileged",
+  "version": "1.1.0",
+  "orientation": "portrait-primary",
+  "categories": ["lifestyle"],
+  "default_locale": "tr-TR",
+  "locales": {
+    "tr-TR": {
+      "name": "Ezan Vakti Türkiye",
+      "subtitle": "Namaz vakitleri",
+      "description": "Namaz vakitleri, sonraki vakte geri sayım, kerahat vakitleri ve imsakiye. Türkiye'nin bütün il ve ilçeleri, Diyanet verisi."
+    }
+  },
+  "developer": {
+    "name": "Yapay Uygulama",
+    "url": "https://muhammedalikrks.github.io/ezan/"
+  },
+  "icons": {
+    "56": "/icons/56.png",
+    "84": "/icons/84.png",
+    "112": "/icons/112.png",
+    "128": "/icons/128.png"
+  },
+  "permissions": {
+    "systemXHR": { "description": "Namaz vakitlerini yılda bir kez indirmek için" },
+    "alarms": { "description": "Vakit girince haber vermek için" },
+    "desktop-notification": { "description": "Vakit bildirimi" }
+  },
+  "messages": [ { "alarm": "/index.html" } ],
+  "cursor": false
+}
