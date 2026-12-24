@@ -1,0 +1,19 @@
+name: ezan.zip ac
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  ac:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip ac ve kaydet
+        run: |
+          unzip -oq ezan.zip
+          rm ezan.zip
+          touch .nojekyll
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A ezan ezan.zip .nojekyll
+          git commit -m "Vakit verisi eklendi"
+          git push
